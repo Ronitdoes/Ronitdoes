@@ -1,99 +1,36 @@
-<!-- ======================================================== -->
-<!--              RONIT's GITHUB PROFILE README                -->
-<!-- ======================================================== -->
-
-<div align="center">
-
-<a href="https://ronitdev707.vercel.app/" target="_blank" rel="noopener noreferrer">
-  <img src="https://raw.githubusercontent.com/Ronitdoes/Ronitdoes/main/header.svg" width="100%" alt="Ronit Mahajan - Creative Developer"/>
+<a href="https://ronitdev707.vercel.app">
+  <img src="https://raw.githubusercontent.com/Ronitdoes/Ronitdoes/main/header.svg?v=2" width="100%" alt="Ronit Mahajan — Full-stack developer"/>
 </a>
 
 <br/>
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=16&pause=1200&color=FF2C2C&center=true&vCenter=true&width=700&lines=Full-Stack+Developer+%F0%9F%9A%80;Building+things+that+actually+work.;B.Tech+CSE+%40+Manipal+University+Jaipur)](https://git.io/typing-svg)
+I'm a full-stack developer and B.Tech Computer Science student at Manipal University Jaipur. I like building products end to end — considered interfaces, dependable backends, and the systems that hold them together.
 
-<br/>
+[Portfolio](https://ronitdev707.vercel.app/) &nbsp;·&nbsp; [GitHub](https://github.com/Ronitdoes) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/ronit-mahajan) &nbsp;·&nbsp; [Email](mailto:ronitdoeswork@gmail.com)
 
-## `> contact me`
+---
 
-<br/>
+## Selected work
 
-[![Portfolio](https://img.shields.io/badge/PORTFOLIO-%23FF2C2C?style=for-the-badge&logo=vercel&logoColor=white)](https://ronitdev707.vercel.app/)
-[![GitHub](https://img.shields.io/badge/GITHUB-%23171717?style=for-the-badge&logo=github&logoColor=%23FF2C2C)](https://github.com/Ronitdoes)
-[![LinkedIn](https://img.shields.io/badge/LINKEDIN-%23171717.svg?style=for-the-badge&logo=data:image/svg+xml;base64,PHN2ZyB4bWxucz0iaHR0cDovL3d3dy53My5vcmcvMjAwMC9zdmciIHZpZXdCb3g9IjAgMCAyNCAyNCI+PHBhdGggZmlsbD0iI0ZGMkMyQyIgZD0iTTE5IDNhMiAyIDAgMCAxIDIgMnYxNGEyIDIgMCAwIDEtMiAySDVhMiAyIDAgMCAxLTItMlY1YTIgMiAwIDAgMSAyLTJoMTRtLS41IDE1LjV2LTUuM2EzLjI2IDMuMjYgMCAwIDAtMy4yNi0zLjI2Yy0uODUgMC0xLjg0LjUyLTIuMzIgMS4zdi0xLjExaC0yLjc5djguMzdoMi43OXYtNC45M2MwLS43Ny42Mi0xLjQgMS4zOS0xLjRhMS40IDEuNCAwIDAgMSAxLjQgMS40djQuOTNoMi43OU02Ljg4IDguNTZhMS42OCAxLjY4IDAgMCAwIDEuNjgtMS42OGMwLS45My0uNzUtMS42OS0xLjY4LTEuNjlhMS42OSAxLjY5IDAgMCAwLTEuNjkgMS42OWMwIC45My43NiAxLjY4IDEuNjkgMS42OG0xLjM5IDkuOTR2LTguMzdINS41djguMzdoMi43N3oiLz48L3N2Zz4=)](https://linkedin.com/in/ronit-mahajan)
-[![Gmail](https://img.shields.io/badge/MAIL-%23171717?style=for-the-badge&logo=gmail&logoColor=%23FF2C2C)](mailto:ronitdoeswork@gmail.com)
+| Project | Description | Built with |
+| :--- | :--- | :--- |
+| [FinPoint](https://github.com/Ronitdoes/FinPoint) | Autonomous-but-bounded revenue recovery platform — AI recommends, while policy and durable workflows execute. | TypeScript · Bun · Next.js · Fastify · PostgreSQL · Temporal |
+| [The Date Crew](https://github.com/Ronitdoes/the-date-crew) | Matchmaker operations dashboard for Indian matrimonial services with compatibility scoring and AI-written intro emails. | Next.js · Express · Supabase · Drizzle · Gemini |
+| [ColdCraft](https://github.com/Ronitdoes/coldcraft) | Turns a resume into a personalized, recruiter-ready cold email for Indian engineering students. | Next.js · Supabase · Gemini · Groq |
+| [Golf Charity](https://github.com/Ronitdoes/Golf-Charity) | Subscription golf platform turning Stableford scorecards into monthly prize draws and charitable giving. | Next.js · Supabase · Three.js · Cashfree |
+| [Browser Agent](https://github.com/Ronitdoes/oracle-course-automation) | Windows desktop app that works through Oracle Academy courses with Playwright and an LLM of your choice. | Python · Playwright · PySide6 |
 
-</div>
+---
 
-<br/>
+## Stack
 
-<img src="https://raw.githubusercontent.com/Ronitdoes/Ronitdoes/main/divider.svg" width="100%"/>
+| Area | Tools |
+| :--- | :--- |
+| **Languages** | TypeScript · JavaScript · Python · Rust · Java · C |
+| **Frontend** | Next.js · React · Tailwind CSS · GSAP · Framer Motion · Three.js |
+| **Backend & data** | Node.js · Bun · Express · Fastify · PostgreSQL · Supabase · Drizzle ORM · Redis · SQLite · Temporal |
+| **AI & tooling** | Gemini · Groq · OpenAI · Playwright · Docker · Git · Vercel |
 
-<div align="center">
+---
 
-## `> tech_stack --list`
-
-</div>
-
-<div align="center">
-
-**Languages**
-
-![TypeScript](https://img.shields.io/badge/TypeScript-%23007ACC.svg?style=for-the-badge&logo=typescript&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-%23F7DF1E.svg?style=for-the-badge&logo=javascript&logoColor=black)
-![C](https://img.shields.io/badge/C-%2300599C.svg?style=for-the-badge&logo=c&logoColor=white)
-![Java](https://img.shields.io/badge/Java-%23ED8B00.svg?style=for-the-badge&logo=openjdk&logoColor=white)
-
-**Frontend**
-
-![Next.js](https://img.shields.io/badge/Next.js-%23000000.svg?style=for-the-badge&logo=next.js&logoColor=white)
-![React](https://img.shields.io/badge/React-%2320232a.svg?style=for-the-badge&logo=react&logoColor=%2361DAFB)
-![TailwindCSS](https://img.shields.io/badge/Tailwind-%2338B2AC.svg?style=for-the-badge&logo=tailwind-css&logoColor=white)
-![Framer Motion](https://img.shields.io/badge/Framer_Motion-%23000.svg?style=for-the-badge&logo=framer&logoColor=white)
-![Three.js](https://img.shields.io/badge/Three.js-%23000000.svg?style=for-the-badge&logo=three.js&logoColor=white)
-![GSAP](https://img.shields.io/badge/GSAP-%2388CE02.svg?style=for-the-badge&logo=greensock&logoColor=black)
-
-**Backend & DB**
-
-![Node.js](https://img.shields.io/badge/Node.js-%23339933.svg?style=for-the-badge&logo=node.js&logoColor=white)
-![Express](https://img.shields.io/badge/Express-%23000000.svg?style=for-the-badge&logo=express&logoColor=white)
-![Supabase](https://img.shields.io/badge/Supabase-%233ECF8E.svg?style=for-the-badge&logo=supabase&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-%23316192.svg?style=for-the-badge&logo=postgresql&logoColor=white)
-![Redis](https://img.shields.io/badge/Redis-%23DC382D.svg?style=for-the-badge&logo=redis&logoColor=white)
-
-**Tools & Infra**
-
-![Vercel](https://img.shields.io/badge/Vercel-%23000000.svg?style=for-the-badge&logo=vercel&logoColor=white)
-![Railway](https://img.shields.io/badge/Railway-%230B0D0E.svg?style=for-the-badge&logo=railway&logoColor=white)
-![Render](https://img.shields.io/badge/Render-%2346E3B7.svg?style=for-the-badge&logo=render&logoColor=black)
-![Git](https://img.shields.io/badge/Git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
-![WSL2](https://img.shields.io/badge/WSL2-%234D4D4D.svg?style=for-the-badge&logo=linux&logoColor=white)
-![Vite](https://img.shields.io/badge/Vite-%23646CFF.svg?style=for-the-badge&logo=vite&logoColor=white)
-
-</div>
-
-<img src="https://raw.githubusercontent.com/Ronitdoes/Ronitdoes/main/divider.svg" width="100%"/>
-
-<div align="center">
-  
-## `> git log --stats`
-
-![GitHub Streak](https://streak-stats.demolab.com?user=Ronitdoes&theme=dark&hide_border=true&background=0d0d0d&ring=FF2C2C&fire=FF2C2C&currStreakLabel=FF2C2C&sideLabels=a3a3a3&dates=555555&count_private=true)
-
-</div>
-
-<img src="https://raw.githubusercontent.com/Ronitdoes/Ronitdoes/main/divider.svg" width="100%"/>
-
-
-<div align="center">
-
-<br/>
-
-# OPEN TO: collabs • projects • ideas
-
-<br/>
-
-*`$ echo "build. reliable. systems." && exit 0`*
-
-</div>
-
+*Open to collaborations, internships, and interesting problems.*
