@@ -14,7 +14,7 @@ I'm an agentic AI engineer and B.Tech Computer Science student at Manipal Univer
 
 | Project | Description | Built with |
 | :--- | :--- | :--- |
-| [Optimal](https://github.com/Ronitdoes/Optimal-harness) | Native Windows coding agent — one desktop executable hosting the agent runtime, workflows, tool execution, and local SQLite history. | Rust · GPUI · SQLite · MCP |
+| [Optimal](https://github.com/Ronitdoes/Optimal-harness) | Native Windows coding agent — one desktop executable hosting the agent runtime, workflows, tool execution, and local SQLite history. | Rust · GPUI · SQLite · Tokio |
 | [FinPoint](https://github.com/Ronitdoes/FinPoint) | Autonomous-but-bounded revenue recovery — AI recommends interventions while policy and durable workflows execute them. | TypeScript · Bun · Fastify · Temporal · PostgreSQL |
 | [Browser Agent](https://github.com/Ronitdoes/oracle-course-automation) | Desktop agent that works through Oracle Academy courses, with Playwright driving the browser and an LLM answering assessments. | Python · Playwright · PySide6 · Gemini |
 | [The Date Crew](https://github.com/Ronitdoes/the-date-crew) | Matchmaker operations dashboard for Indian matrimonial services with compatibility scoring and AI-written intro emails. | Next.js · Express · Supabase · Drizzle · Gemini |
@@ -26,11 +26,12 @@ I'm an agentic AI engineer and B.Tech Computer Science student at Manipal Univer
 
 | Area | Tools |
 | :--- | :--- |
-| **Languages** | TypeScript · Python · Rust · JavaScript · Java · C |
-| **Agent systems** | Tool use · MCP · Agent runtimes · Workflows · Context engineering · Evaluations & benchmarks |
-| **Models & providers** | Gemini · Groq · OpenAI · local / scripted models |
-| **Backend & data** | Bun · Node.js · Fastify · Express · PostgreSQL · Supabase · SQLite · Redis · Temporal |
-| **Interfaces & tooling** | Next.js · React · Tailwind CSS · Three.js · GPUI · Playwright · Docker · Git · Vercel |
+| **Languages** | Rust · TypeScript · Python · C# · JavaScript · Java · C |
+| **Agent systems** | Agent runtimes · Model loops · Tool calling · Workflows · Context engineering · Evaluations & benchmarks |
+| **Models & search** | Anthropic Claude · Gemini · Groq · OpenAI · Tavily · Exa |
+| **Backend & data** | Bun · Node.js · Fastify · FastAPI · PostgreSQL · Drizzle ORM · SQLAlchemy · Supabase · SQLite · Redis · Temporal · Kafka |
+| **Frontend & desktop** | Next.js · React · Tailwind CSS · Three.js · GPUI · WPF / WinForms |
+| **Windows & tooling** | Windows APIs (Win32) · .NET 10 · Playwright · Docker · Git · Vercel |
 
 ---
 
