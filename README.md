@@ -1,5 +1,5 @@
 <a href="https://ronitdev707.vercel.app">
-  <img src="https://raw.githubusercontent.com/Ronitdoes/Ronitdoes/main/header.svg?v=3" width="100%" alt="Ronit Mahajan — Agentic AI engineer"/>
+  <img src="https://raw.githubusercontent.com/Ronitdoes/Ronitdoes/main/header.svg?v=4" width="100%" alt="Ronit Mahajan — animated banner"/>
 </a>
 
 <br/>
