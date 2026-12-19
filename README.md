@@ -26,12 +26,12 @@ I'm an agentic AI engineer and B.Tech Computer Science student at Manipal Univer
 
 | Area | Tools |
 | :--- | :--- |
-| **Languages** | Rust · TypeScript · Python · C# · JavaScript · Java · C |
+| **Languages** | Rust · TypeScript · Python · JavaScript · Java |
 | **Agent systems** | Agent runtimes · Model loops · Tool calling · Workflows · Context engineering · Evaluations & benchmarks |
 | **Models & search** | Anthropic Claude · Gemini · Groq · OpenAI · Tavily · Exa |
 | **Backend & data** | Bun · Node.js · Fastify · FastAPI · PostgreSQL · Drizzle ORM · SQLAlchemy · Supabase · SQLite · Redis · Temporal · Kafka |
-| **Frontend & desktop** | Next.js · React · Tailwind CSS · Three.js · GPUI · WPF / WinForms |
-| **Windows & tooling** | Windows APIs (Win32) · .NET 10 · Playwright · Docker · Git · Vercel |
+| **Frontend & desktop** | Next.js · React · Tailwind CSS · Three.js · GPUI |
+| **Tooling** | Playwright · Docker · Git · Vercel |
 
 ---
 
