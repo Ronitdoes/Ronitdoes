@@ -36,4 +36,6 @@ I'm an agentic AI engineer and B.Tech Computer Science student at Manipal Univer
 
 ---
 
+<img src="https://raw.githubusercontent.com/Ronitdoes/Ronitdoes/main/assests/bongo-cat-transparent.gif" width="120" align="right" alt="Bongo cat"/>
+
 *Open to collaborations, internships, and interesting problems in agentic AI.*
