@@ -4,7 +4,7 @@
 
 <br/>
 
-I'm an agentic AI engineer and B.Tech Computer Science student at Manipal University Jaipur. I build AI agents end to end — harnesses, agent runtimes, tool use, and the interfaces people use to direct them. My latest project is [**Optimal**](https://github.com/Ronitdoes/Optimal-harness), a native Windows coding agent written in Rust.
+I'm an agentic AI engineer and B.Tech Computer Science student at Manipal University Jaipur. I build AI agents end to end — harnesses, agent runtimes, tool use, and the interfaces people use to direct them.
 
 [Portfolio](https://ronitdev707.vercel.app/) &nbsp;·&nbsp; [GitHub](https://github.com/Ronitdoes) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/ronit-mahajan) &nbsp;·&nbsp; [Email](mailto:ronitdoeswork@gmail.com)
 
@@ -19,8 +19,6 @@ I'm an agentic AI engineer and B.Tech Computer Science student at Manipal Univer
 | [Browser Agent](https://github.com/Ronitdoes/oracle-course-automation) | Desktop agent that works through Oracle Academy courses, with Playwright driving the browser and an LLM answering assessments. | Python · Playwright · PySide6 · Gemini |
 | [The Date Crew](https://github.com/Ronitdoes/the-date-crew) | Matchmaker operations dashboard for Indian matrimonial services with compatibility scoring and AI-written intro emails. | Next.js · Express · Supabase · Drizzle · Gemini |
 | [ColdCraft](https://github.com/Ronitdoes/coldcraft) | Turns a resume into a personalized, recruiter-ready cold email for Indian engineering students. | Next.js · Supabase · Gemini · Groq |
-
-*Earlier work: [Golf Charity](https://github.com/Ronitdoes/Golf-Charity) — subscription golf turning Stableford scorecards into monthly prize draws and charitable giving.*
 
 ---
 
