@@ -6,7 +6,7 @@
 
 I'm an agentic AI engineer and B.Tech Computer Science student at Manipal University Jaipur. I build AI agents end to end — harnesses, agent runtimes, tool use, and the interfaces people use to direct them.
 
-[Portfolio](https://ronitdev707.vercel.app/) &nbsp;·&nbsp; [GitHub](https://github.com/Ronitdoes) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/ronit-mahajan) &nbsp;·&nbsp; [Email](mailto:ronitdoeswork@gmail.com)
+[Portfolio](https://ronitdev707.vercel.app/) &nbsp;·&nbsp; [GitHub](https://github.com/Ronitdoes) &nbsp;·&nbsp; [LinkedIn](https://linkedin.com/in/ronit-mahajan) &nbsp;·&nbsp; [Email](mailto:ronitdoeswork@gmail.com) &nbsp;·&nbsp; [X](https://x.com/RonitMahajan6)
 
 ---
 
