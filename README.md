@@ -14,7 +14,7 @@ I'm an agentic AI engineer and B.Tech Computer Science student at Manipal Univer
 
 | Project | Description | Built with |
 | :--- | :--- | :--- |
-| [Optimal](https://github.com/Ronitdoes/Optimal-harness) | Native Windows coding agent — one desktop executable hosting the agent runtime, workflows, tool execution, and local SQLite history. | Rust · GPUI · SQLite · Tokio |
+| [Optimal](https://github.com/Ronitdoes/Optimal-harness) | Local-first native coding agent for Windows, macOS and Linux — one Rust process hosts the desktop UI, agent runtime, workflows and tool execution, with plan mode, per-action approvals, diff review and local SQLite history. | Rust · GPUI · SQLite · Tokio |
 | [FinPoint](https://github.com/Ronitdoes/FinPoint) | Autonomous-but-bounded revenue recovery — AI recommends interventions while policy and durable workflows execute them. | TypeScript · Bun · Fastify · Temporal · PostgreSQL |
 | [Browser Agent](https://github.com/Ronitdoes/oracle-course-automation) | Desktop agent that works through Oracle Academy courses, with Playwright driving the browser and an LLM answering assessments. | Python · Playwright · PySide6 · Gemini |
 | [The Date Crew](https://github.com/Ronitdoes/the-date-crew) | Matchmaker operations dashboard for Indian matrimonial services with compatibility scoring and AI-written intro emails. | Next.js · Express · Supabase · Drizzle · Gemini |
